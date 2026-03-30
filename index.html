@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wedding Vina & Dadang</title>
+
+<style>
+body {
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #0a1f33, #1e3c5a);
+    color:white;
+    text-align:center;
+}
+
+.container {
+    padding:20px;
+}
+
+h1 {
+    font-size:42px;
+    margin-top:20px;
+}
+
+.section {
+    margin:30px 10px;
+    padding:20px;
+    background: rgba(255,255,255,0.07);
+    border-radius:20px;
+    backdrop-filter: blur(10px);
+}
+
+img {
+    width:90%;
+    max-width:320px;
+    border-radius:15px;
+    margin:10px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.4);
+}
+
+.btn {
+    display:inline-block;
+    margin-top:10px;
+    padding:12px 20px;
+    background:gold;
+    color:black;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.countdown {
+    font-size:22px;
+    margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<audio autoplay loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+
+<h1>🏴‍☠️ Vina & Dadang</h1>
+<p>“Perjalanan cinta kami dimulai…”</p>
+
+<div class="section">
+<h2>⏳ Countdown</h2>
+<div id="countdown" class="countdown"></div>
+</div>
+
+<div class="section">
+<h2>💍 Mempelai</h2>
+
+<p><b>Vina Ayu Amelia</b><br>
+Putri ke-2 dari Bapak Karna & Ibu Nani Suryani</p>
+
+<p><b>Dadang Bahtiar</b><br>
+Putra ke-3 dari Bapak Taswan Hasanudin & Ibu Een Rohaeni</p>
+
+</div>
+
+<div class="section">
+<h2>📸 Galeri</h2>
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+<img src="foto3.jpg">
+</div>
+
+<div class="section">
+<h2>💒 Acara</h2>
+<p>Akad: 15 April 2026 - 09.00 WIB</p>
+<p>Resepsi: 15 April 2026 - 10.00 WIB</p>
+
+<a class="btn" href="https://www.google.com/maps" target="_blank">
+Lihat Lokasi
+</a>
+</div>
+
+<div class="section">
+<h2>💌 Amplop Digital</h2>
+
+<p><b>Vina Ayu Amelia</b><br>
+Seabank: 901304430413</p>
+
+<p><b>Dadang Bahtiar</b><br>
+BNI: 2028444088</p>
+
+</div>
+
+<div class="section">
+<h2>❤️</h2>
+<p>See You On Our Journey, Nakama!</p>
+</div>
+
+</div>
+
+<script>
+var countDownDate = new Date("April 15, 2026 09:00:00").getTime();
+
+var x = setInterval(function() {
+  var now = new Date().getTime();
+  var distance = countDownDate - now;
+
+  var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+  document.getElementById("countdown").innerHTML =
+  days + " Hari " + hours + " Jam "
+  + minutes + " Menit " + seconds + " Detik";
+
+}, 1000);
+</script>
+
+</body>
+</html>
